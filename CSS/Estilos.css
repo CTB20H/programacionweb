@@ -53,7 +53,7 @@ hr {
 
 }    
 #encabezado {
-    width: 90%;
+    width: auto;
     height: auto;
     background-color: #101b41;
     margin: 1em;
