@@ -13,7 +13,7 @@ body {
 ul {
     text-align: center;
     padding: 10px;
-    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    font-family: 'Oswald';
     font-size: 20px;
     text-transform: uppercase;
 }
@@ -52,7 +52,7 @@ hr {
 
 
 }    
-#encabezado {
+#Encabezado {
     width: auto;
     height: auto;
     background-color: #101b41;
@@ -68,9 +68,12 @@ hr {
     
 }
 /* Selector de clase */
-.imagen {
+.imagenlogo {
     border-radius: 20px;
-
+    width: 90%;
+    border-width: 100%;
+    margin: 15px;
+    align-items: center;
 }
 
 .menu {
@@ -87,25 +90,48 @@ hr {
     margin: 0 auto;
     max-width: 100%;
     height: auto;
+    border-radius: 20px;
+    
 
 }
 
-.modelo {
-    padding: 10px;
+.logo {
+    height: -20%;
+    padding: 4px;
     text-align: center;
-    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
-    font-size: 20px;
+    font-family: 'Oswald';
+    font-size: 34px;
+    border: transparent;
+    font-weight: bold;
+    color: #000;    
+}
+.modelo {
+    padding: 4px;
+    text-align: center;
+    font-family: 'Oswald';
+    font-size: 28px;
     border: transparent;
     font-weight: bold;
     color: #000;
 
 }
 
+.NombreModelo {
+    font-family: 'Oswald';
+    font-weight: 400px;
+    text-align: center;
+    font-weight: bold;
+    font-size: 22px;
+    padding: 7px 21px;
+    font-style: normal;
+    background-color: #82adab;
+    color: #000;
+}
 .descripcion {
     font-family: 'Oswald';
     font-weight: 400px;
     text-align: justify;
-    font-weight: bold;
+    font-weight: normal;
     font-size: 17px;
     padding: 7px 21px;
     font-style: normal;
@@ -123,8 +149,8 @@ hr {
     background-color: white;
     text-align: center;
     width: 100%;
-    font-size: 15px;
-    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    font-size: 18px;
+    font-family:'Oswald';
 
 }
 .boton:hover {
