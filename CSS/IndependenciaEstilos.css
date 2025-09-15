@@ -3,9 +3,80 @@
 #Encabezado {
     width: auto;
     height: auto;
-    background-color: #a58541;
+    background-color: #251a03;
     margin: 1em;
+    font-size: 26px;
     text-align: center;
-    font-family: 'Oswald';
-    font-style: normal;
+    font-family: 'Libertinus Serif Display';
+    font-style: bold;
+    color: rgb(163, 138, 138);
+}
+
+body {
+    background-color: #f3cf82;
+}
+
+ul {
+    text-align: center;
+    padding: 10px;
+    font-family: 'Libertinus Serif Display';
+    font-size: 22px;
+    text-transform: uppercase;
+}
+li {
+    display: inline;
+    margin: 3em;
+   
+
+}
+
+.titulo {
+    text-align: center;
+    font-size: 30px;
+    font-weight: bold;
+    font-family: 'Libertinus Serif Display';
+    
+    
+}
+
+.imagen {
+    width: auto;
+    align-items: center;
+    padding: 10px;
+    border-radius: 20px;
+    margin: auto;
+    display: block;
+}
+
+.footer {
+    background-color: #251a03;
+    font-family: 'Libertinus Serif Display';
+    font-size: 26px;
+    text-align: center;
+    font-weight: bold;
+    color: rgb(163, 138, 138);
+}
+
+.nombres {
+    font-family: 'Libertinus Serif Display';
+    text-align: center;
+    font-size: 28px;
+    font-weight: bold;
+}
+
+.box {
+    background-color: rgb(3, 63, 63);
+    width: 800px;
+    box-sizing: border-box;
+    border-radius: 10px;
+    border-width: 80%;
+    margin: auto;
+}
+
+.desc {
+     font-family: 'Libertinus Serif Display';
+     font-size: 22px;
+     text-align: center;
+     color: rgb(101, 238, 192);
+     margin: 1em;
 }
