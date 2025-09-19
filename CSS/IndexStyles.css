@@ -1,0 +1,40 @@
+@import url('https://fonts.googleapis.com/css2?family=Oswald:wght@200..700&display=swap');
+
+* {
+    background-color: rgb(2, 2, 88);
+}
+ul {
+    text-align: center;
+    padding: 10px;
+    font-family: 'Oswald';
+    font-size: 20px;
+    text-transform: uppercase;
+    color: rgb(12, 236, 225);
+    background-color: rgb(170, 176, 180);
+}
+li {
+    display: inline;
+    margin: 3em;
+    padding: 10px,30px;
+    background-color: rgb(170, 176, 180);
+    color: rgb(12, 236, 225);
+}
+li a {
+    text-decoration: none;
+
+}
+
+li a:hover {
+    color: rgb(95, 6, 6);
+    font-size: 30px;
+}
+
+.footer {
+    text-align: center;
+    margin: 12px;
+    background-color: rgb(170, 176, 180);
+    color: rgb(109, 7, 7);
+    font-family: 'Oswald';
+    font-size: 26px;
+    font-weight: bold;
+}

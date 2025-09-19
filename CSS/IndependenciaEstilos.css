@@ -76,13 +76,14 @@ li {
 .desc {
      font-family: 'Libertinus Serif Display';
      font-size: 22px;
-     text-align: center;
+     text-align: justify;
      color: rgb(101, 238, 192);
      margin: 1em;
 }
 
 .muchoTXT {
     font-family: 'Libertinus Serif Display';
+    margin: 22px;
     font-size: 24px;
     text-align: justify;
     font-weight: bold;
@@ -93,6 +94,7 @@ li {
 .TXTRel {
     font-family: 'Libertinus Serif Display';
     font-size: 24px;
+    margin: 15px;
     text-align: justify;
     font-weight: bold;
     color: #100b29;
@@ -111,6 +113,7 @@ li {
 .TXTModer {
     font-family: 'Libertinus Serif Display';
     font-size: 24px;
+    margin: 12px;
     text-align: justify;
     font-weight: bold;
     color: #a498e2;
