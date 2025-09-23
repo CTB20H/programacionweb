@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contactos</title>
+    <link rel="stylesheet" href="/CSS/Formulario.css">
+</head>
+<body>
+    <header class="Encabezado">
+
+        <h2>Contactos</h2>
+
+    </header>
+    <section class="card">
+        <form action="https://formsubmit.co/matematicogoku@gmail.com" method="post">
+            <label for="Nombre">Nombre: </label>
+            <input type="text" id="nombre" name="Nombre" placeholder="Escribe tu nombre" required>
+            <br>
+            <label for="Edad">Edad</label>
+            <input type="number" name="Edad" id="Edad" maxlength="3" placeholder="Tu edad"> 
+            <br>
+            <label for="EstadoCivil">Estado Civil</label>
+            <select name="Estado Civil" id="EdCivil">
+
+            <option value="Soltero">Soltero</option>
+            <option value="Casado">Casado</option>
+            <option value="Divorciado">Divorciado</option>
+            <option value="Unión Libre">Unión Libre</option>
+            <option value="Viudo">Viudo</option>
+
+            </select>
+            <br>
+            <label for="Sexo">Sexo</label>
+            <label for="Masculino">Masculino</label>
+            <input type="radio" name="Masculino" id="IdSexo">
+
+            <label for="Femenino">Femenino</label>
+            <input type="radio" name="Femenino" id="IdSexo">
+            <br>
+            <label for="Idiomas">Idiomas</label>
+            <label for="Español">Español</label>
+            <input type="checkbox" name="Español" id="Español">
+            
+            <label for="Ingles">Ingles</label>
+            <input type="checkbox" name="Ingles" id="Ingles">
+
+            <label for="Chino">Chino</label>
+            <input type="checkbox" name="Chino" id="Chino">
+            <br>
+            <label for="FechaNac">Fecha Nacimiento</label>
+            <input type="date" name="Fecha Nac" id="FecNac">
+            <br>
+            <label for="Correo">Correo Electronico</label>
+            <input type="email" name="Email" id="Email">
+            <br>
+            <textarea name="Comentarios" id="Comentarios" 
+            cols="50" rows="5" placeholder="Escribe aquí tus comentarios">
+            </textarea>
+            <br>
+            <button type="submit">Enviar</button>
+            <button type="reset">Limpiar</button>
+        </form>
+           
+    </section>
+</body>
+</html>
