@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cotización</title>
+    <link rel="stylesheet" href="/CSS/Cotizacion.css">
+    <img class="img" src="/Assets/LogoCotizacion.jpg" alt="LogoCoti">
+</head>
+    <header class="Titulo">
+        <h1>Cotización</h1>
+    </header>
+<body>
+    <section class="Tarjeta">
+        <form action="https://formsubmit.co/microinformaticamx@gmail.com" method="post">
+            <label for="NombreCliente ">Nombre del cliente: </label>
+            <input type="text" name="NombreC" id="NombreCliente" minlength="3" placeholder="Ingresé su nombre" required>
+            <br>
+            <label for="Email">Email: </label>
+            <input type="email" name="Email" id="Email" placeholder="Ingrese su dirección de correo electrónico" required>
+            <br>
+            <label for="Población">Población: </label>
+            <input type="text" name="Población" id="Población" minlength="12" maxlength="30" placeholder="Ingrese su lugar de residencia" required>
+            <br>
+            <label for="Edad">Edad: </label>
+            <input type="number" name="Edad" id="Edad" min="18" max="100" placeholder="Ingresé su edad" required>
+            <br>
+            <label for="Automóvil">Automóvil a comprar: </label>
+                <select name="Auto" id="Auto" required>
+                    <option value="Corolla 2018">Toyota Corolla 2018</option>
+                    <option value="Camry 2011">Toyota Camry 2011</option>
+                    <option value="Corolla 2013">Toyota Corolla 2013</option>
+                    <option value="Mustang 6Gen">Ford Mustang 6ta generación</option>
+                    <option value="Mustang GT">Ford Mustang GT 5.0</option>
+                    <option value="Focus 2014">Ford Focus 2014</option>
+                    <option value="Versa 2022">Nissan Versa 2022</option>
+                    <option value="Nismo 2015">Nissan Nismo 307z 2015</option>
+                    <option value="Versa 2017">Nissan Versa 2017</option>
+                </select>
+            <br>
+            <label for="PagoIn">Porcentaje de pago inicial: </label>
+            <input type="number" name="PagoIn" id="PInicial" min="10%" max="100%" required>
+            <br>
+            <label for="Plazos">Plazo de pago: </label>
+                <label for="12 Meses">12 Meses</label>
+                <input type="radio" name="Meses" id="12">
+                <label for="24 Meses">24 Meses</label>
+                <input type="radio" name="Meses" id="24">
+                <label for="36 Meses">36 Meses</label>
+                <input type="radio" name="Meses" id="36">
+                <label for="48 Meses">48 Meses</label>
+                <input type="radio" name="Meses" id="48">
+                <label for="60 Meses">60 Meses</label>
+                <input type="radio" name="Meses" id="60">
+            <br>
+            <br>
+            <label for="Comentarios">Comentarios</label>
+            <br>
+            <textarea name="Comentarios" id="Comentarios" 
+            cols="100" rows="3" maxlength="200" placeholder="Escribe aquí tus comentarios">
+            </textarea>
+            <br>
+            <button type="submit">Enviar</button>
+            <button type="reset">Limpiar</button>
+        </form>
+    </section>
+</body>
+</html>

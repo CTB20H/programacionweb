@@ -1,0 +1,62 @@
+@import url('https://fonts.googleapis.com/css2?family=Libertinus+Serif+Display&family=Oswald:wght@200..700&family=Smooch+Sans:wght@100..900&display=swap');
+* {
+    
+}
+.img {
+    align-items: center;
+    width: 30%;
+    margin: auto;
+    height: auto;
+}
+.Titulo {
+    font-family: 'Smooch Sans';
+    font-weight: bold;
+    display: block;
+    font-size: 28px;
+    width: 60%;
+    border-radius: 10px;
+    align-items: center;
+    margin: 15px auto;
+    height: auto;
+    color: black;
+    background-color: rgb(0, 89, 255);
+    border-color: black;
+}
+
+body {
+    background-color: white;
+    font-family: 'Smooch Sans';
+    font-size: 24px;
+    padding: 18px;
+    text-align: center;
+    margin: auto;
+    height: auto;
+    padding: 20px;
+}
+
+.Tarjeta {
+    font-family: 'Smooch Sans';
+    font-size: 24px;
+    padding: 18px;
+    font-weight: bold;
+    margin: auto;
+    background-color: rgb(0, 89, 255);
+    border: 20px;
+    border-color: black;
+    border-radius: 10px;
+    align-items: center;
+    display: block;
+    width: 60%;
+}
+
+button {
+    width: 70%;
+    padding: 5px;
+    color: rgb(0, 89, 255);
+    background-color: black;
+    border-radius: 4px;
+    cursor: pointer;
+    margin: 10px auto;
+    display: flex;
+    flex-direction: column;
+}
