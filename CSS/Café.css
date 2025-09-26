@@ -42,13 +42,25 @@ li {
     font-weight: bold;
     margin: 20px;
     display: inline-block;
+    border: 20px;
+    border-radius: 10px;
     color: #260101;
+    background-color: white;
+}
+
+#Contenedorimg {
+    text-align: center;
+    padding: 20px;
+    border: 10px solid;
 }
 
 .img {
-    width: 100px;
+    display: inline-block;
+    width: 300px;
+    height: auto;
     border: 10px;
     border-top: 1px solid;
+    margin: 20px;
     margin-left: 5px;
     margin-right: 5px;
 }
@@ -61,12 +73,50 @@ body {
 }
 
 
-.Sección {
-    width: 64%;
+.Seccion {
+    width: 64% auto;
     height: 64%;
     font-family: 'Roboto Condensed';
+    color: white;
+    text-align: justify;
+    align-items: center;
+    border: 10px;
+    border-radius: 10px;
+    margin: 25px;
+    background-color: #260101;
 }
-
+.Textito {
+    font-family: 'Roboto Condensed';
+    font-size: 18px;
+    font-weight: bold;
+    text-align: justify;
+    color: white;
+    margin: 20px 40px 20px 40px;
+}
+h4 {
+    font-family: 'Roboto Condensed';
+    font-size: 28px;
+    font-weight: bold;
+    text-align: justify;
+    color: white;
+    margin: 20px 40px 20px 40px;
+}
+h6 {
+    font-family: 'Roboto Condensed';
+    font-size: 18px;
+    font-weight: bold;
+    text-align: justify;
+    color: white;
+    margin: 20px 40px 20px 40px;
+}
+h5 {
+    font-family: 'Roboto Condensed';
+    font-size: 24px;
+    font-weight: bold;
+    text-align: justify;
+    color: white;
+    margin: 20px 40px 20px 40px;
+}
 .Aside {
     margin: 35%;
     height: 35%;
