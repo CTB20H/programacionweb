@@ -1,34 +1,51 @@
 @import url('https://fonts.googleapis.com/css2?family=Libertinus+Serif+Display&family=Oswald:wght@200..700&family=Roboto+Condensed:ital,wght@0,100..900;1,100..900&family=Smooch+Sans:wght@100..900&display=swap');
 * {
-    margin: 900px auto;
-    height: 1000px auto;
-    font-family: 'Roboto Condensed';
+    margin: auto;
 }
 
 .Encabezado {
-    margin: 60px;
-    height: 150px;
+    background-color: #260101;
+    color: white;
+    width: 90%;
+    height: 15% auto;
     font-family: 'Roboto Condensed';
+    font-size: 30px;
+    align-items: center;
+    text-align: center;
+    border: 10px;
+    border-radius: 10px;
+    margin: 30px auto;
 }
 
 .BarraNav {
-    margin: 60px;
-    height: 50px;
-    display: flex;
-    flex-direction: column;
-    font-family: 'Roboto Condensed';
+    width: 5% auto;
+    height: 5% auto;
+    align-items: center;
 }
 ul {
-    flex-direction: column;
     text-align: center;
-    justify-content: center;
     font-family: 'Roboto Condensed';
 }
+.Menú {
+    font-family: 'Roboto Condensed';
+    font-size: 30px;
+    text-align: center;
+    width: 80%;
+    border: 10px;
+    border-radius: 10px;
+    color: white;
+    background-color: #260101;
+}
 li {
-
+    font-family: 'Roboto Condensed';
+    font-size: 26px;
+    font-weight: bold;
+    margin: 20px;
+    display: inline-block;
+    color: #260101;
 }
 
-img {
+.img {
     width: 100px;
     border: 10px;
     border-top: 1px solid;
@@ -37,25 +54,44 @@ img {
 }
 
 body {
+    width: 900px auto;
+    height: 1000px auto;
+    background-color: #BF8563;
     font-family: 'Roboto Condensed';
 }
 
 
 .Sección {
-    margin: 576px;
-    height: 640px;
+    width: 64%;
+    height: 64%;
     font-family: 'Roboto Condensed';
 }
 
 .Aside {
-    margin: 315px;
-    height: 350px;
+    margin: 35%;
+    height: 35%;
     font-family: 'Roboto Condensed';
 }
 
-.PiePag {
-    margin: 90px;
-    height: 100px;
+.Conentarios {
+    background-position: center;
+    background-color: #260101;
+    color: white;
+    margin: auto;
+    align-items: center;
+    text-align: center;
     font-family: 'Roboto Condensed';
+    font-size: 20px;
     
+}
+
+.PiePag {
+    color: white;
+    background-color: #260101;
+    margin: 10%;
+    height: 10%;
+    font-family: 'Roboto Condensed';
+    text-align: center;
+    font-weight: bold;
+    font-size: 30px;
 }
