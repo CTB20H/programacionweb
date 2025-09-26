@@ -1,0 +1,61 @@
+@import url('https://fonts.googleapis.com/css2?family=Libertinus+Serif+Display&family=Oswald:wght@200..700&family=Roboto+Condensed:ital,wght@0,100..900;1,100..900&family=Smooch+Sans:wght@100..900&display=swap');
+* {
+    margin: 900px auto;
+    height: 1000px auto;
+    font-family: 'Roboto Condensed';
+}
+
+.Encabezado {
+    margin: 60px;
+    height: 150px;
+    font-family: 'Roboto Condensed';
+}
+
+.BarraNav {
+    margin: 60px;
+    height: 50px;
+    display: flex;
+    flex-direction: column;
+    font-family: 'Roboto Condensed';
+}
+ul {
+    flex-direction: column;
+    text-align: center;
+    justify-content: center;
+    font-family: 'Roboto Condensed';
+}
+li {
+
+}
+
+img {
+    width: 100px;
+    border: 10px;
+    border-top: 1px solid;
+    margin-left: 5px;
+    margin-right: 5px;
+}
+
+body {
+    font-family: 'Roboto Condensed';
+}
+
+
+.Sección {
+    margin: 576px;
+    height: 640px;
+    font-family: 'Roboto Condensed';
+}
+
+.Aside {
+    margin: 315px;
+    height: 350px;
+    font-family: 'Roboto Condensed';
+}
+
+.PiePag {
+    margin: 90px;
+    height: 100px;
+    font-family: 'Roboto Condensed';
+    
+}
