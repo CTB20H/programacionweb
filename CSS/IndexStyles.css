@@ -3,6 +3,16 @@
 * {
     background-color: rgb(2, 2, 88);
 }
+
+.Index{
+    font-family: 'Oswald';
+    font-size: 20px;
+    font-weight: bold;
+}
+.Index a:hover{
+    cursor: pointer;
+    color: rgb(116, 20, 20);
+}
 ul {
     text-align: center;
     padding: 10px;
