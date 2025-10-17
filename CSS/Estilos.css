@@ -32,6 +32,7 @@ nav {
 }
 
 ul {
+    color: #101b41;
     text-align: center;
     padding: 10px;
     font-family: 'Oswald';
@@ -130,7 +131,47 @@ hr {
 .menu .navbar ul li a:hover{
     color: darkcyan;
 }
+#menu {
+    display: none;
+}
 
+.menu-icon {
+    width: 25px;
+}
+
+.menu-label {
+    cursor: pointer;
+    display: none;
+}
+
+p {
+    text-align: center;
+    color: black;
+    z-index: 1000;
+}
+
+@media (max-width:660px) {
+    .menu {
+        padding: 30px;
+    }
+    .menu-label{
+        display: initial;
+    }
+    .menu .navbar{
+        position: absolute;
+        top: 100%;
+        left: 0;
+        right: 0;
+        background-color: rgb(5, 5, 4);
+        display: none;
+    }
+    .menu .navbar ul li{
+        width: 100%;
+    }
+    .menu:checked~.navbar{
+        display: initial;
+    }
+}
 .img {
     display: block;
     width: auto;
@@ -246,6 +287,7 @@ padding: 20px 10px;
     flex-direction: row;
     justify-content: stretch;
     align-items: center;
+    margin: 10px auto;
     padding: 10px;
     border: 2px, solid black;
     width: auto;
