@@ -1,0 +1,59 @@
+@import url('https://fonts.googleapis.com/css2?family=Libertinus+Serif+Display&family=Oswald:wght@200..700&family=Roboto+Condensed:ital,wght@0,100..900;1,100..900&family=Smooch+Sans:wght@100..900&display=swap');
+* {
+    margin: auto;
+    padding: auto;
+}
+
+header {
+    background-color: #96BFD9;
+}
+
+body {
+    font-family: 'Oswald';
+    color: #243773;
+    font-size: 20px;
+}
+.img {
+    width: 450px;
+    margin: 20px;
+    border-radius: 10px;
+    border: 5px solid #243773;
+}
+
+.btnGanancia {
+    font-family: 'Oswald'; 
+    font-size: 20px; 
+    color: #243773;
+}
+
+.Botones {
+    display: flexbox;
+    justify-content: space-around;
+    gap: 20px;
+    margin: 20px auto;
+}
+.btnEnviar {
+    font-family: 'Oswald'; 
+    font-size: 22px; 
+    color: white;
+    background-color: #021E73;
+}
+.btnCalcular {
+    font-family: 'Oswald'; 
+    font-size: 22px; 
+    color: white;
+    background-color: #021E73;
+} 
+.btnLimpiar {
+    font-family: 'Oswald'; 
+    font-size: 22px; 
+    color: white;
+    background-color: #021E73;
+}
+
+footer {
+    background-color: #96BFD9;
+    font-size: 20px;
+    color: #021E73;
+    font-weight: bold;
+}

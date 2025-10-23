@@ -3,7 +3,7 @@ const id = document.getElementById("idInput");
 const nombre = document.getElementById("nombreInput");
 const escuela = document.getElementById("escuelaInput");
 const tabla = document.getElementById("tabla");
-const tbody = document.getElementById("tablaBody");
+const tbody = document.getElementById("TablaBody");
 const btnAgregar = document.getElementById("btnAgregar");
 
 //Función 
@@ -19,18 +19,18 @@ function agregarFila(){
     }
 
     //Crear una nueva fila
-    const fila = document.getElementById("tr");
+    const fila = document.createElement("tr");
 
     //Crear y agregar celdas
-    const celdaId = document.getElementById("td");
+    const celdaId = document.createElement("td");
     celdaId.textContent = txtId;
     fila.appendChild(celdaId);
 
-    const celdaNombre = document.getElementById("td");
+    const celdaNombre = document.createElement("td");
     celdaNombre.textContent = txtNombre;
     fila.appendChild(celdaNombre);
 
-    const celdaEscuela = document.getElementById("td");
+    const celdaEscuela = document.createElement("td");
     celdaEscuela.textContent = txtEscuela;
     fila.appendChild(celdaEscuela);
 
@@ -44,5 +44,40 @@ function agregarFila(){
     document.getElementById("escuelaInput").value = '';
 }
 
+function listarAlumnos(){
+    fetch("/js/Alumnos.json")
+    .then(respuesta=>respuesta.json())
+    .then(datos=>{
+
+        let tabla = document.getElementById("tabla");
+        // ciclo
+        datos.forEach(alumno => {
+            
+             //Crear una nueva fila
+    const fila = document.createElement("tr");
+
+    //Crear y agregar celdas
+    const celdaId = document.createElement("td");
+    celdaId.textContent = alumno.id;
+    fila.appendChild(celdaId);
+
+    const celdaNombre = document.createElement("td");
+    celdaNombre.textContent = alumno.nombre;
+    fila.appendChild(celdaNombre);
+
+    const celdaEscuela = document.createElement("td");
+    celdaEscuela.textContent = alumno.escuela;
+    fila.appendChild(celdaEscuela);
+
+    //Agregar la fila al cuerpo de la tabla
+    tbody.appendChild(fila);
+
+        }); // Termina el ciclo
+    }) // Termina el fetch
+
+    .catch(error =>console.log("Error " +console.error))
+}
+
 //Eventos
     btnAgregar.addEventListener('click',agregarFila);
+    document.addEventListener('DOMContentLoaded',listarAlumnos);
