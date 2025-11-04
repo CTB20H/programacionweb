@@ -1,18 +1,10 @@
 @import url('https://fonts.googleapis.com/css2?family=Oswald:wght@200..700&display=swap');
 
 * {
-    background-color: rgb(2, 2, 88);
+    margin: auto;
+    padding: auto;
 }
 
-.Index{
-    font-family: 'Oswald';
-    font-size: 20px;
-    font-weight: bold;
-}
-.Index a:hover{
-    cursor: pointer;
-    color: rgb(116, 20, 20);
-}
 ul {
     text-align: center;
     padding: 10px;
@@ -20,13 +12,12 @@ ul {
     font-size: 20px;
     text-transform: uppercase;
     color: rgb(12, 236, 225);
-    background-color: rgb(170, 176, 180);
+    background-color: rgb(76, 113, 138);
 }
 li {
     display: inline;
     margin: 3em;
     padding: 10px,30px;
-    background-color: rgb(170, 176, 180);
     color: rgb(12, 236, 225);
 }
 li a {
@@ -39,10 +30,18 @@ li a:hover {
     font-size: 30px;
 }
 
+body {
+    font-family: 'Oswald';
+    font-size: 20px;
+    font-weight: bold;
+    background-color: rgb(20, 20, 138);
+    color: rgb(202, 163, 163);
+}
+
 .footer {
     text-align: center;
     margin: 12px;
-    background-color: rgb(170, 176, 180);
+    background-color: rgb(76, 113, 138);
     color: rgb(109, 7, 7);
     font-family: 'Oswald';
     font-size: 26px;
