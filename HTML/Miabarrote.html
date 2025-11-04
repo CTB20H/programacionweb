@@ -12,22 +12,23 @@
     </center>
 </header>
 <body>
+    <form action="https://formsubmit.co/microinformaticamx@gmail.com" method="POST">
     <center>
     <h2 style="font-size: 26px;">Calculo de ganancia</h2><br>
         <p>Número del producto</p>
-        <input type="number" id="Número" placeholder="12345">
+        <input type="number" name="Numero" id="Numero" placeholder="12345">
         <br>
         <p>Nombre del producto</p>
-        <input type="text" id="Nombre">
+        <input type="text" name="Nombre" id="Nombre">
         <br>
         <p>Precio de venta</p>
-        <input type="number" id="PrecioV" placeholder="000.00">
+        <input type="number" name="PrecioV" id="PrecioV" placeholder="000.00">
         <br>
         <p>Precio de compra</p>
-        <input type="number" id="PrecioC" placeholder="000.00">
+        <input type="number" name="PrecioC" id="PrecioC" placeholder="000.00">
         <br>
         <p>Cantidad de producto</p>
-        <input type="number" id="Número" placeholder="000.00">
+        <input type="number" name="Cantidad" id="Cantidad" placeholder="000.00">
         <br>
         <p>Unidad de medida</p>
         <select name="Unidades" id="Unidades" style="font-family: 'Oswald'; color: #243773;">
@@ -36,20 +37,23 @@
             <option value="text">Kilogramos</option>
         </select>
         <br><br>
-    <button class="btnGanancia">Calcular ganancia</button><br>
+    <button class="btnGanancia" id="btnGanancia">Calcular ganancia</button><br>
     <input type="number" disabled><br><br>
     <p>Total de Compra</p>
-    <input type="number" id="TotalC" placeholder="000.00" disabled>
+    <input type="number" name="TotalC" id="TotalC" placeholder="000.00" readonly>
     <p>Total de Venta</p>
-    <input type="number" id="TotalV" placeholder="000.00" disabled>
+    <input type="number" name="TotalV" id="TotalV" placeholder="000.00" readonly>
     <p>Ganancia</p>
-    <input type="number" id="Ganancia" placeholder="000.00" disabled>
+    <input type="number" name="Ganancia" id="Ganancia" placeholder="000.00" readonly>
     <br><br>
+    <p>Email</p>
+    <input type="email" name="Email" id="Email">
     <div class="Botones">
-        <button class="btnEnviar">Enviar</button>
-        <button class="btnCalcular">Calcular</button>
-        <button class="btnLimpiar">Limpiar</button>
+        <button type="submit" class="btnEnviar" id="btnEnviar">Enviar</button>
+        <button class="btnCalcular" id="btnCalcular">Calcular</button>
+        <button class="btnLimpiar" id="btnLimpiar">Limpiar</button>
     </div>
+    </form>
     </center>
 </body>
 <br>
@@ -58,4 +62,5 @@
     Todos los derechos reservados para César López Hernández
     </center>
 </footer>
+<script src="/js/Miabarrote.js"></script>
 </html>
